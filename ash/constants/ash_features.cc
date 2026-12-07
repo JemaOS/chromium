@@ -504,8 +504,9 @@ BASE_FEATURE(kCrostiniContainerless,
 BASE_FEATURE(kCrostiniGpuSupport,
              "CrostiniGpuSupport",
              //---***JEMAOS BEGIN***---
-             // GPU acceleration for Crostini enabled by default on JemaOS
-             // (equivalent of chrome://flags/#crostini-gpu-support = Enabled).
+             // GPU acceleration for Crostini enabled by default on JemaOS.
+             // Not exposed in chrome://flags: a feature flag would only ever
+             // display "Default", which users read as "off".
              base::FEATURE_ENABLED_BY_DEFAULT);
              //---***JEMAOS END***---
 

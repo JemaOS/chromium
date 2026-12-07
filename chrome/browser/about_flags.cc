@@ -6226,9 +6226,13 @@ const FeatureEntry kFeatureEntries[] = {
     {"camera-app-preview-ocr", flag_descriptions::kCameraAppPreviewOcrName,
      flag_descriptions::kCameraAppPreviewOcrDescription, kOsCrOS,
      FEATURE_VALUE_TYPE(ash::features::kCameraAppPreviewOcr)},
-    {"crostini-gpu-support", flag_descriptions::kCrostiniGpuSupportName,
-     flag_descriptions::kCrostiniGpuSupportDescription, kOsCrOS,
-     FEATURE_VALUE_TYPE(ash::features::kCrostiniGpuSupport)},
+    //---***JEMAOS BEGIN***---
+    // crostini-gpu-support is intentionally not exposed: kCrostiniGpuSupport is
+    // ENABLED_BY_DEFAULT on JemaOS, so Linux GPU acceleration is always on.
+    // A feature flag can only ever show "Default" until the user overrides it,
+    // which read as "disabled" and sent users hunting for a switch that does
+    // not exist. No flag => nothing to enable, and no misleading state.
+    //---***JEMAOS END***---
     {"disable-camera-frame-rotation-at-source",
      flag_descriptions::kDisableCameraFrameRotationAtSourceName,
      flag_descriptions::kDisableCameraFrameRotationAtSourceDescription, kOsCrOS,

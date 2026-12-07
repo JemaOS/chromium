@@ -1849,11 +1849,6 @@
     "expiry_milestone": 150
   },
   {
-    "name": "crostini-gpu-support",
-    "owners": [ "denniskempin@chromium.org", "drmasquatch@google.com", "clumptini@google.com" ],
-    "expiry_milestone": 150
-  },
-  {
     "name": "crostini-multi-container",
     "owners": [ "sidereal@chromium.org", "davidmunro@google.com", "nverne@chromium.org", "clumptini@google.com" ],
     "expiry_milestone": 150
